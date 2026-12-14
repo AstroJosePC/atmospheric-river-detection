@@ -1,0 +1,601 @@
+{
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "kinds_by_seed": {
+    "42": {
+      "spatial": 7,
+      "mixed": 5,
+      "level": 4
+    },
+    "43": {
+      "mixed": 9,
+      "spatial": 5,
+      "level": 2
+    },
+    "44": {
+      "spatial": 8,
+      "mixed": 6,
+      "level": 2
+    },
+    "45": {
+      "mixed": 7,
+      "spatial": 7,
+      "level": 2
+    },
+    "46": {
+      "spatial": 9,
+      "level": 4,
+      "mixed": 3
+    }
+  },
+  "families_by_seed": {
+    "42": {
+      "ridge": 8,
+      "edge": 8
+    },
+    "43": {
+      "ridge": 9,
+      "edge": 5,
+      "spot": 2
+    },
+    "44": {
+      "ridge": 10,
+      "edge": 4,
+      "spot": 2
+    },
+    "45": {
+      "ridge": 8,
+      "edge": 8
+    },
+    "46": {
+      "ridge": 9,
+      "edge": 6,
+      "spot": 1
+    }
+  },
+  "dryness_detectors_by_seed": {
+    "42": 7,
+    "43": 4,
+    "44": 4,
+    "45": 7,
+    "46": 2
+  },
+  "primary": {
+    "closed_form_max_error": 0.9182001428346211,
+    "orientation_agreement": [
+      {
+        "filter": 0,
+        "family": "ridge",
+        "template_deg": 40.0,
+        "drive_deg": 45.0,
+        "diff_deg": 5.0,
+        "agree": true
+      },
+      {
+        "filter": 1,
+        "family": "ridge",
+        "template_deg": 65.0,
+        "drive_deg": 60.0,
+        "diff_deg": 5.0,
+        "agree": true
+      },
+      {
+        "filter": 2,
+        "family": "edge",
+        "template_deg": 40.0,
+        "drive_deg": 15.0,
+        "diff_deg": 25.0,
+        "agree": true
+      },
+      {
+        "filter": 4,
+        "family": "ridge",
+        "template_deg": 5.0,
+        "drive_deg": 15.0,
+        "diff_deg": 10.0,
+        "agree": true
+      },
+      {
+        "filter": 6,
+        "family": "edge",
+        "template_deg": 115.0,
+        "drive_deg": 105.0,
+        "diff_deg": 10.0,
+        "agree": true
+      },
+      {
+        "filter": 7,
+        "family": "edge",
+        "template_deg": 195.0,
+        "drive_deg": 195.0,
+        "diff_deg": 0.0,
+        "agree": true
+      },
+      {
+        "filter": 8,
+        "family": "edge",
+        "template_deg": 260.0,
+        "drive_deg": 285.0,
+        "diff_deg": 25.0,
+        "agree": true
+      },
+      {
+        "filter": 9,
+        "family": "edge",
+        "template_deg": 40.0,
+        "drive_deg": 15.0,
+        "diff_deg": 25.0,
+        "agree": true
+      },
+      {
+        "filter": 11,
+        "family": "edge",
+        "template_deg": 35.0,
+        "drive_deg": 0.0,
+        "diff_deg": 35.0,
+        "agree": false
+      },
+      {
+        "filter": 14,
+        "family": "edge",
+        "template_deg": 340.0,
+        "drive_deg": 330.0,
+        "diff_deg": 10.0,
+        "agree": true
+      },
+      {
+        "filter": 15,
+        "family": "edge",
+        "template_deg": 260.0,
+        "drive_deg": 195.0,
+        "diff_deg": 65.0,
+        "agree": false
+      }
+    ],
+    "filters": [
+      {
+        "seed": 42,
+        "filter": 0,
+        "sum_w": 1.2161313332617283,
+        "bias": -0.1308733969926834,
+        "level_index": 0.6985827048751238,
+        "kind": "level",
+        "z_star": 0.10761452600820182,
+        "u_star": 5.088981500084908,
+        "ivt_star": 161.22455219110657,
+        "polarity_level": "on_above",
+        "always_on_uniform": false,
+        "spatial_family": "ridge",
+        "spatial_corr": 0.6164033303614966,
+        "spatial_orientation_deg": 40.0,
+        "spatial_polarity": "dark",
+        "spatial_norm": 0.5169072474286267,
+        "closed_form_max_error": 0.9182001428346211
+      },
+      {
+        "seed": 42,
+        "filter": 1,
+        "sum_w": 0.830417986959219,
+        "bias": -0.009915471076965332,
+        "level_index": 0.5917409126689984,
+        "kind": "level",
+        "z_star": 0.011940337556118315,
+        "u_star": 5.005636160976236,
+        "ivt_star": 148.25200126241816,
+        "polarity_level": "on_above",
+        "always_on_uniform": false,
+        "spatial_family": "ridge",
+        "spatial_corr": 0.3911561583197942,
+        "spatial_orientation_deg": 65.0,
+        "spatial_polarity": "bright",
+        "spatial_norm": 0.47618016363267374,
+        "closed_form_max_error": 0.9182001428346211
+      },
+      {
+        "seed": 42,
+        "filter": 2,
+        "sum_w": -0.35667335032485425,
+        "bias": 0.2525663375854492,
+        "level_index": 0.3298069185191397,
+        "kind": "mixed",
+        "z_star": 0.708116648904143,
+        "u_star": 5.612101203298341,
+        "ivt_star": 272.7187729745783,
+        "polarity_level": "on_below",
+        "always_on_uniform": false,
+        "spatial_family": "edge",
+        "spatial_corr": 0.5895801958864428,
+        "spatial_orientation_deg": 40.0,
+        "spatial_polarity": "rising",
+        "spatial_norm": 0.4012865089182902,
+        "closed_form_max_error": 0.9182001428346211
+      },
+      {
+        "seed": 42,
+        "filter": 3,
+        "sum_w": -0.4417973975650966,
+        "bias": 0.3311282694339752,
+        "level_index": 0.25653855595592656,
+        "kind": "mixed",
+        "z_star": 0.7495025350057322,
+        "u_star": 5.648153985843524,
+        "ivt_star": 282.76714385523024,
+        "polarity_level": "on_below",
+        "always_on_uniform": false,
+        "spatial_family": "ridge",
+        "spatial_corr": 0.4733754849173819,
+        "spatial_orientation_deg": 75.0,
+        "spatial_polarity": "dark",
+        "spatial_norm": 0.6556526166338061,
+        "closed_form_max_error": 0.9182001428346211
+      },
+      {
+        "seed": 42,
+        "filter": 4,
+        "sum_w": -0.025409890338778496,
+        "bias": 0.21279986202716827,
+        "level_index": 0.028316617019638057,
+        "kind": "spatial",
+        "z_star": 8.374686359917522,
+        "u_star": 12.29073483168499,
+        "ivt_star": 217668.86902279963,
+        "polarity_level": "on_below",
+        "always_on_uniform": false,
+        "spatial_family": "ridge",
+        "spatial_corr": 0.572175890492413,
+        "spatial_orientation_deg": 5.0,
+        "spatial_polarity": "dark",
+        "spatial_norm": 0.3682978906254592,
+        "closed_form_max_error": 0.9182001428346211
+      },
+      {
+        "seed": 42,
+        "filter": 5,
+        "sum_w": -0.2487913779914379,
+        "bias": -0.1940552294254303,
+        "level_index": 0.13413263896677877,
+        "kind": "spatial",
+        "z_star": -0.7799917786222827,
+        "u_star": 4.3157546804869185,
+        "ivt_star": 73.8701051358464,
+        "polarity_level": "on_below",
+        "always_on_uniform": false,
+        "spatial_family": "ridge",
+        "spatial_corr": 0.5123687086682612,
+        "spatial_orientation_deg": 25.0,
+        "spatial_polarity": "dark",
+        "spatial_norm": 0.6823662769045817,
+        "closed_form_max_error": 0.9182001428346211
+      },
+      {
+        "seed": 42,
+        "filter": 6,
+        "sum_w": -0.00055487867211923,
+        "bias": -0.057538654655218124,
+        "level_index": 0.0004593709113674419,
+        "kind": "spatial",
+        "z_star": -103.69592047115924,
+        "u_star": -85.33813332567411,
+        "ivt_star": 0.0,
+        "polarity_level": "on_below",
+        "always_on_uniform": false,
+        "spatial_family": "edge",
+        "spatial_corr": 0.6571849249179824,
+        "spatial_orientation_deg": 115.0,
+        "spatial_polarity": "rising",
+        "spatial_norm": 0.5084500185769949,
+        "closed_form_max_error": 0.9182001428346211
+      },
+      {
+        "seed": 42,
+        "filter": 7,
+        "sum_w": -0.06316980021074414,
+        "bias": -0.10178450495004654,
+        "level_index": 0.03902417156571391,
+        "kind": "spatial",
+        "z_star": -1.611284262582402,
+        "u_star": 3.5915849216930256,
+        "ivt_star": 35.291549633070204,
+        "polarity_level": "on_below",
+        "always_on_uniform": false,
+        "spatial_family": "edge",
+        "spatial_corr": 0.6195937284110021,
+        "spatial_orientation_deg": 195.0,
+        "spatial_polarity": "rising",
+        "spatial_norm": 0.6575485185090608,
+        "closed_form_max_error": 0.9182001428346211
+      },
+      {
+        "seed": 42,
+        "filter": 8,
+        "sum_w": -0.06550617096945643,
+        "bias": -0.08829005062580109,
+        "level_index": 0.029220909462893713,
+        "kind": "spatial",
+        "z_star": -1.3478127223611969,
+        "u_star": 3.8211047662874567,
+        "ivt_star": 44.654618153182284,
+        "polarity_level": "on_below",
+        "always_on_uniform": false,
+        "spatial_family": "edge",
+        "spatial_corr": 0.6257488762411825,
+        "spatial_orientation_deg": 260.0,
+        "spatial_polarity": "rising",
+        "spatial_norm": 0.8225284691474419,
+        "closed_form_max_error": 0.9182001428346211
+      },
+      {
+        "seed": 42,
+        "filter": 9,
+        "sum_w": 0.19718362018465996,
+        "bias": -0.16513152420520782,
+        "level_index": 0.10092106225991325,
+        "kind": "spatial",
+        "z_star": 0.8374505146551435,
+        "u_star": 5.724768737495939,
+        "ivt_star": 305.3624069128697,
+        "polarity_level": "on_above",
+        "always_on_uniform": false,
+        "spatial_family": "edge",
+        "spatial_corr": 0.6922476240523346,
+        "spatial_orientation_deg": 40.0,
+        "spatial_polarity": "rising",
+        "spatial_norm": 0.7503957470002587,
+        "closed_form_max_error": 0.9182001428346211
+      },
+      {
+        "seed": 42,
+        "filter": 10,
+        "sum_w": -0.450419656932354,
+        "bias": 0.3321509063243866,
+        "level_index": 0.27732082834629074,
+        "kind": "mixed",
+        "z_star": 0.7374254236294809,
+        "u_star": 5.637633165553409,
+        "ivt_star": 279.79733055990096,
+        "polarity_level": "on_below",
+        "always_on_uniform": false,
+        "spatial_family": "ridge",
+        "spatial_corr": 0.7936040835534701,
+        "spatial_orientation_deg": 120.0,
+        "spatial_polarity": "dark",
+        "spatial_norm": 0.5614965952867996,
+        "closed_form_max_error": 0.9182001428346211
+      },
+      {
+        "seed": 42,
+        "filter": 11,
+        "sum_w": -1.675238685682416,
+        "bias": -0.21719039976596832,
+        "level_index": 0.9277438716708356,
+        "kind": "level",
+        "z_star": -0.12964743568913872,
+        "u_star": 4.8822937928235355,
+        "ivt_star": 130.93294390934625,
+        "polarity_level": "on_below",
+        "always_on_uniform": false,
+        "spatial_family": "edge",
+        "spatial_corr": 0.5649583836703247,
+        "spatial_orientation_deg": 35.0,
+        "spatial_polarity": "rising",
+        "spatial_norm": 0.39573840641534413,
+        "closed_form_max_error": 0.9182001428346211
+      },
+      {
+        "seed": 42,
+        "filter": 12,
+        "sum_w": -0.3701811283826828,
+        "bias": 0.25998610258102417,
+        "level_index": 0.22485939564261948,
+        "kind": "mixed",
+        "z_star": 0.7023213304170868,
+        "u_star": 5.607052686113495,
+        "ivt_star": 271.3403813898508,
+        "polarity_level": "on_below",
+        "always_on_uniform": false,
+        "spatial_family": "ridge",
+        "spatial_corr": 0.238599705276942,
+        "spatial_orientation_deg": 40.0,
+        "spatial_polarity": "bright",
+        "spatial_norm": 0.6068325754882438,
+        "closed_form_max_error": 0.9182001428346211
+      },
+      {
+        "seed": 42,
+        "filter": 13,
+        "sum_w": -0.7791544646024704,
+        "bias": 0.010902640409767628,
+        "level_index": 0.8423102722573637,
+        "kind": "level",
+        "z_star": 0.01399291270868893,
+        "u_star": 5.007424235428759,
+        "ivt_star": 148.51911369014948,
+        "polarity_level": "on_below",
+        "always_on_uniform": false,
+        "spatial_family": "ridge",
+        "spatial_corr": 0.663494377737333,
+        "spatial_orientation_deg": 0.0,
+        "spatial_polarity": "bright",
+        "spatial_norm": 0.22539160049731494,
+        "closed_form_max_error": 0.9182001428346211
+      },
+      {
+        "seed": 42,
+        "filter": 14,
+        "sum_w": -0.026581179350614548,
+        "bias": 0.05124478414654732,
+        "level_index": 0.014130244587860908,
+        "kind": "spatial",
+        "z_star": 1.9278596886395318,
+        "u_star": 6.6746646691290765,
+        "ivt_star": 791.0817998571654,
+        "polarity_level": "on_below",
+        "always_on_uniform": false,
+        "spatial_family": "edge",
+        "spatial_corr": 0.5986444480414231,
+        "spatial_orientation_deg": 340.0,
+        "spatial_polarity": "rising",
+        "spatial_norm": 0.672229597731533,
+        "closed_form_max_error": 0.9182001428346211
+      },
+      {
+        "seed": 42,
+        "filter": 15,
+        "sum_w": -0.7304522693157196,
+        "bias": -0.16897526383399963,
+        "level_index": 0.4133950919620202,
+        "kind": "mixed",
+        "z_star": -0.23132964456704883,
+        "u_star": 4.793714643970941,
+        "ivt_star": 119.74907643970172,
+        "polarity_level": "on_below",
+        "always_on_uniform": false,
+        "spatial_family": "edge",
+        "spatial_corr": 0.533383211455556,
+        "spatial_orientation_deg": 260.0,
+        "spatial_polarity": "rising",
+        "spatial_norm": 0.5956129564418354,
+        "closed_form_max_error": 0.9182001428346211
+      }
+    ]
+  },
+  "logistic": {
+    "threshold": 0.16336532479674473,
+    "ecc_median_positive": 0.8985878259317052,
+    "uniform_field_crossing_ivt": 476.0,
+    "coef_standardized": [
+      0.15050455550548833,
+      1.2083973319761045,
+      0.6960899071515362
+    ],
+    "features": [
+      "max_ivt",
+      "mean_ivt",
+      "eccentricity"
+    ]
+  },
+  "zero_padding_ivt": 146.70757719011223,
+  "H1": {
+    "hypothesis": "H1: layer-1 level filters have effective IVT thresholds near 250",
+    "criterion": "median IVT* of level-sensitive (L >= 0.2), sum w > 0 filters in [200.0, 312.5] supports; outside [150.0, 400.0] falsifies; needs 4 of 5 seeds",
+    "per_seed": {
+      "42": {
+        "n_level_on_above": 2,
+        "median_ivt_star": 154.73827672676236,
+        "ivt_star": [
+          161.2,
+          148.3
+        ],
+        "n_level_on_below": 7,
+        "median_ivt_star_on_below": 271.3403813898508,
+        "ivt_star_on_below": [
+          272.7,
+          282.8,
+          279.8,
+          130.9,
+          271.3,
+          148.5,
+          119.7
+        ],
+        "n_any_polarity_in_support_band": 4,
+        "support": false,
+        "falsify": false
+      },
+      "43": {
+        "n_level_on_above": 7,
+        "median_ivt_star": 184.04000349352214,
+        "ivt_star": [
+          208.2,
+          139.7,
+          182.2,
+          136.7,
+          184.0,
+          191.6,
+          191.3
+        ],
+        "n_level_on_below": 4,
+        "median_ivt_star_on_below": 146.15442328822655,
+        "ivt_star_on_below": [
+          152.1,
+          289.5,
+          78.1,
+          140.3
+        ],
+        "n_any_polarity_in_support_band": 2,
+        "support": false,
+        "falsify": false
+      },
+      "44": {
+        "n_level_on_above": 4,
+        "median_ivt_star": 212.4890883943637,
+        "ivt_star": [
+          205.7,
+          219.2,
+          235.1,
+          181.3
+        ],
+        "n_level_on_below": 4,
+        "median_ivt_star_on_below": 135.9114272386143,
+        "ivt_star_on_below": [
+          142.0,
+          269.0,
+          67.1,
+          129.8
+        ],
+        "n_any_polarity_in_support_band": 4,
+        "support": true,
+        "falsify": false
+      },
+      "45": {
+        "n_level_on_above": 2,
+        "median_ivt_star": 194.05446993661639,
+        "ivt_star": [
+          190.9,
+          197.2
+        ],
+        "n_level_on_below": 7,
+        "median_ivt_star_on_below": 129.4521997689092,
+        "ivt_star_on_below": [
+          101.7,
+          78.4,
+          271.9,
+          277.2,
+          171.8,
+          129.5,
+          79.6
+        ],
+        "n_any_polarity_in_support_band": 2,
+        "support": false,
+        "falsify": false
+      },
+      "46": {
+        "n_level_on_above": 5,
+        "median_ivt_star": 196.52318374976295,
+        "ivt_star": [
+          162.5,
+          204.9,
+          208.6,
+          134.8,
+          196.5
+        ],
+        "n_level_on_below": 2,
+        "median_ivt_star_on_below": 189.11269267744225,
+        "ivt_star_on_below": [
+          112.6,
+          265.6
+        ],
+        "n_any_polarity_in_support_band": 3,
+        "support": false,
+        "falsify": false
+      }
+    },
+    "n_support": 1,
+    "n_falsify": 0,
+    "verdict": "inconclusive"
+  }
+}

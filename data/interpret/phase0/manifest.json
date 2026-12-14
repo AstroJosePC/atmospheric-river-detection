@@ -1,0 +1,234 @@
+{
+  "git_commit": "1db9c7ba1a2b29b2f660af9c77caf6ba5d62f696",
+  "variant": "primary",
+  "pipeline_config": {
+    "data_dir": "data",
+    "raw_data_dir": null,
+    "area": [
+      60.0,
+      -180.0,
+      10.0,
+      -110.0
+    ],
+    "start_date": "2010-10-01",
+    "end_date": "2023-03-31",
+    "months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "pl_months": [
+      "2023-01"
+    ],
+    "hours": [
+      "00:00",
+      "06:00",
+      "12:00",
+      "18:00"
+    ],
+    "pressure_levels": [
+      1000,
+      975,
+      950,
+      925,
+      900,
+      850,
+      800,
+      750,
+      700,
+      600,
+      500,
+      400,
+      300
+    ],
+    "pl_variables": [
+      "specific_humidity",
+      "u_component_of_wind",
+      "v_component_of_wind"
+    ],
+    "sl_variables": [
+      "surface_pressure",
+      "vertical_integral_of_eastward_water_vapour_flux",
+      "vertical_integral_of_northward_water_vapour_flux"
+    ],
+    "gravity": 9.80665,
+    "ivt_source": "native",
+    "ivt_threshold": 250.0,
+    "min_length_km": 2000.0,
+    "min_aspect_ratio": 2.0,
+    "min_centroid_lat": 20.0,
+    "require_poleward": false,
+    "min_object_pixels": 20,
+    "coarsen_factor": 2,
+    "patch_size": 64,
+    "stride": 32,
+    "pos_coverage": 0.25,
+    "naive_coverage": 0.1,
+    "lead_hours": 0,
+    "splits": {
+      "train": [
+        "2010-10-01T00:00",
+        "2019-03-31T18:00"
+      ],
+      "val": [
+        "2019-10-01T00:00",
+        "2021-03-31T18:00"
+      ],
+      "test": [
+        "2021-10-01T00:00",
+        "2023-03-31T18:00"
+      ]
+    },
+    "min_buffer_hours": 48.0,
+    "seed": 42,
+    "device": "auto",
+    "epochs": 40,
+    "patience": 8,
+    "batch_size": 64,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "threshold_method": "youden",
+    "smoothgrad_samples": 25,
+    "smoothgrad_noise": 0.15,
+    "n_saliency_examples": 4,
+    "max_saliency_patches": 2000
+  },
+  "interpret_config": {
+    "pipeline_config": null,
+    "pipeline_overrides": {},
+    "variant": "primary",
+    "filled_config": "configs/filled_jan2023.json",
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "primary_seed": 42,
+    "seed_epochs": null,
+    "device": "auto",
+    "batch_size": 512,
+    "min_seeds_agree": 4,
+    "n_boot": 2000,
+    "block": "1D",
+    "block_sensitivity": "5D",
+    "ci_level": 0.95,
+    "gate_auc_range": 0.02,
+    "flank_band_deg": [
+      2.0,
+      4.0
+    ],
+    "boundary_band_deg": 1.0,
+    "core_ivt": 750.0,
+    "truncated_frac": 0.5,
+    "level_index_level": 0.5,
+    "level_index_mixed": 0.2,
+    "h1_support_band": [
+      200.0,
+      312.5
+    ],
+    "h1_falsify_band": [
+      150.0,
+      400.0
+    ],
+    "dissect_quantile": 0.995,
+    "dissect_n_quantile_patches": 5000,
+    "dissect_positions_per_patch": 256,
+    "iou_floor": 0.04,
+    "iou_floor_strict": 0.1,
+    "n_exemplars": 9,
+    "actmax_steps": 256,
+    "actmax_lr": 0.05,
+    "n_random_nets": 3,
+    "probe_alphas": [
+      0.1,
+      1.0,
+      10.0,
+      100.0,
+      1000.0,
+      10000.0
+    ],
+    "probe_max_train_patches": null,
+    "tcav_n_concept": 300,
+    "tcav_n_random": 30,
+    "tcav_n_targets": 500,
+    "h8_acc_margin": 0.1,
+    "h8_delta_r2": 0.01,
+    "attribution_methods": [
+      "occlusion",
+      "ig_climatology",
+      "ig_low_ivt",
+      "lrp",
+      "gradcam",
+      "smoothgrad",
+      "input_x_gradient"
+    ],
+    "ig_steps": 32,
+    "ig_low_ivt": 50.0,
+    "occlusion_window": 8,
+    "occlusion_stride": 4,
+    "smoothgrad_samples": 25,
+    "smoothgrad_noise": 0.15,
+    "n_fidelity_patches": 500,
+    "deletion_steps": 20,
+    "fid_random_spearman_max": 0.5,
+    "fid_cross_seed_min": 0.5,
+    "n_crp_patches": 500,
+    "n_random_channels": 5,
+    "max_grading_patches": null
+  },
+  "files": {
+    "data/models/simple_cnn.pth": {
+      "bytes": 1148469,
+      "sha256": "51313d3c2f9562e0f2a6a300c5a31df18ba65cda9146a49b44f407fb3d634881"
+    },
+    "data/results/metrics.json": {
+      "bytes": 9099,
+      "sha256": "f253b616ae10395d3e2bdd9f1e7b7583689e4e4eb27b771b05f21c3542597853"
+    },
+    "data/results/test_predictions.npz": {
+      "bytes": 945884,
+      "sha256": "94482e338daf1ae4af728a830c85a97a625dd1b3167e3eb5176e8b0c73e4f5ca",
+      "content_sha256": "85b90a2ca4f646b91c44fb190d6228e6497b8b52820592cbf473a65348dd04bc"
+    },
+    "data/processed/train.npz": {
+      "bytes": 330096250,
+      "sha256": "5971be4ec63d9899f46927767116c3d7acef3c57023c016dfa5c0c1f08fee52f",
+      "content_sha256": "30cbfcd4dd2aba70c01e0ef4294eaad159dcfafc427a3f7aded3c782ec99d2fd"
+    },
+    "data/processed/val.npz": {
+      "bytes": 73427754,
+      "sha256": "93d1a7974f4a5e06447642e3491b0d2d9799ac7cdc3128eb9e48648658879404",
+      "content_sha256": "5bbcd06691a576fcca1df25436aecf47e91895db665a7427c4c6dfad90232103"
+    },
+    "data/processed/test.npz": {
+      "bytes": 71136250,
+      "sha256": "7d68952a140a19d7563c4128a1d5b235bf0091147874fb12b2cc009aebebb294",
+      "content_sha256": "840b29834b3861fae9f6920ab57db3bac3407c1367304e1daeea0857dc77361b"
+    },
+    "data/processed/split_info.json": {
+      "bytes": 4470,
+      "sha256": "b6814614d1f54684926c6ba11f24a515adc565da56ac7fd9652af7cf690be696"
+    },
+    "data/processed/ivt_objects.csv": {
+      "bytes": 13157730,
+      "sha256": "51ec59bdd9e6d07b279d4e21a9d2698e84f69330024c4a69032fc2b4814abacd"
+    },
+    "data/processed/fields.nc": {
+      "bytes": 2562152949,
+      "sha256": "340e37d7cd689437cebcbe36d3e6e87f822a06309b8c11c320dfd7646f7c2bd6"
+    },
+    "data/raw/era5_pl_202301.nc": {
+      "bytes": 395807955,
+      "sha256": "aa8ff93a077ea7d1b3f6d2d519475e2f92aac0a91391e3cf44cba0bdeda87d5e"
+    },
+    "data/raw/era5_sl_202301.nc": {
+      "bytes": 22602502,
+      "sha256": "c6502972bdf25b87d2674ca7abab76d27d9b968f62d900661c516ca2ca929069"
+    }
+  }
+}

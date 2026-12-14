@@ -1,0 +1,17 @@
+{
+  "train": {
+    "identical": true,
+    "steps_primary": 6560,
+    "steps_filled": 6560
+  },
+  "val": {
+    "identical": true,
+    "steps_primary": 1460,
+    "steps_filled": 1460
+  },
+  "test": {
+    "identical": false,
+    "steps_primary": 1412,
+    "steps_filled": 1456
+  }
+}

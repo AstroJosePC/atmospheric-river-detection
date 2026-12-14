@@ -1,0 +1,22 @@
+# Credentials & sensitive tokens
+.cdsapirc
+
+# Python caches
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# macOS filesystem metadata
+.DS_Store
+
+# Large, reproducible pipeline intermediates & caches
+data/raw/
+data/processed/
+data_filled/raw/
+data_filled/processed/
+data/interpret/cache/
+data/interpret_filled/cache/
+data/trackb_51day_outputs/processed/*.nc
+data/trackb_51day_outputs/processed/*.npz
+*.download
+*.partial.bak

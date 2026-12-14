@@ -1,0 +1,87 @@
+{
+  "area": [
+    60.0,
+    -180.0,
+    10.0,
+    -110.0
+  ],
+  "start_date": "2022-12-01",
+  "end_date": "2023-01-20",
+  "months": [
+    12,
+    1
+  ],
+  "pl_months": [],
+  "hours": [
+    "00:00",
+    "06:00",
+    "12:00",
+    "18:00"
+  ],
+  "pressure_levels": [
+    1000,
+    975,
+    950,
+    925,
+    900,
+    850,
+    800,
+    750,
+    700,
+    600,
+    500,
+    400,
+    300
+  ],
+  "pl_variables": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+  ],
+  "sl_variables": [
+    "surface_pressure",
+    "vertical_integral_of_eastward_water_vapour_flux",
+    "vertical_integral_of_northward_water_vapour_flux"
+  ],
+  "gravity": 9.80665,
+  "ivt_source": "computed",
+  "ivt_threshold": 250.0,
+  "min_length_km": 2000.0,
+  "min_aspect_ratio": 2.0,
+  "min_centroid_lat": 20.0,
+  "require_poleward": false,
+  "min_object_pixels": 20,
+  "coarsen_factor": 2,
+  "patch_size": 64,
+  "stride": 16,
+  "pos_coverage": 0.1,
+  "naive_coverage": 0.1,
+  "lead_hours": 0,
+  "splits": {
+    "train": [
+      "2022-12-01T00:00",
+      "2022-12-31T18:00"
+    ],
+    "val": [
+      "2023-01-03T00:00",
+      "2023-01-06T18:00"
+    ],
+    "test": [
+      "2023-01-09T00:00",
+      "2023-01-20T18:00"
+    ]
+  },
+  "min_buffer_hours": 48.0,
+  "seed": 42,
+  "device": "auto",
+  "epochs": 40,
+  "patience": 8,
+  "batch_size": 64,
+  "learning_rate": 0.001,
+  "weight_decay": 0.0001,
+  "threshold_method": "youden",
+  "smoothgrad_samples": 25,
+  "smoothgrad_noise": 0.15,
+  "n_saliency_examples": 4,
+  "max_saliency_patches": 100000
+}

@@ -1,0 +1,13 @@
+{
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "auc_range": 0.003571002138641366,
+  "threshold": 0.02,
+  "analysis_unit": "single",
+  "note": "Every interpretability claim must hold in at least 4 of 5 seeds."
+}

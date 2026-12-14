@@ -1,0 +1,43 @@
+{
+  "parameters": {
+    "features.0.weight": 144,
+    "features.0.bias": 16,
+    "features.3.weight": 4608,
+    "features.3.bias": 32,
+    "features.6.weight": 18432,
+    "features.6.bias": 64,
+    "classifier.1.weight": 262144,
+    "classifier.1.bias": 64,
+    "classifier.4.weight": 64,
+    "classifier.4.bias": 1
+  },
+  "total_parameters": 285569,
+  "conv_parameters": 23296,
+  "head_parameters": 262273,
+  "head_fraction": 0.9184225178503269,
+  "receptive_field_px": [
+    3,
+    4,
+    8,
+    10,
+    18,
+    22
+  ],
+  "receptive_field_deg": [
+    1.5,
+    2.0,
+    4.0,
+    5.0,
+    9.0,
+    11.0
+  ],
+  "batch_norm": false,
+  "dropout_layers": [
+    "classifier.3"
+  ],
+  "input_transform": "z = (log1p(IVT) - x_mean) / x_std, natural log",
+  "x_mean": 4.995234489440918,
+  "x_std": 0.8711371421813965,
+  "zero_padding_ivt": 146.70757719011223,
+  "note": "Zero padding (z = 0) corresponds to IVT = expm1(x_mean), not to dry air."
+}

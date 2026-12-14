@@ -1,0 +1,20 @@
+{
+  "pipeline_config": null,
+  "seeds": [42, 43, 44, 45, 46],
+  "primary_seed": 42,
+  "filled_config": "configs/filled_jan2023.json",
+  "n_boot": 2000,
+  "block": "1D",
+  "block_sensitivity": "5D",
+  "gate_auc_range": 0.02,
+  "min_seeds_agree": 4,
+  "h1_support_band": [200.0, 312.5],
+  "h1_falsify_band": [150.0, 400.0],
+  "dissect_quantile": 0.995,
+  "iou_floor": 0.04,
+  "iou_floor_strict": 0.1,
+  "fid_random_spearman_max": 0.5,
+  "fid_cross_seed_min": 0.5,
+  "h8_acc_margin": 0.1,
+  "h8_delta_r2": 0.01
+}

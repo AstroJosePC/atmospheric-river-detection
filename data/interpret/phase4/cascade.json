@@ -1,0 +1,191 @@
+{
+  "occlusion": [
+    {
+      "stage": "classifier.4",
+      "median_spearman": 0.7783266329843144,
+      "frac_finite": 0.998
+    },
+    {
+      "stage": "classifier.1",
+      "median_spearman": 0.45902594987411305,
+      "frac_finite": 0.998
+    },
+    {
+      "stage": "features.6",
+      "median_spearman": 0.37056963836118106,
+      "frac_finite": 0.998
+    },
+    {
+      "stage": "features.3",
+      "median_spearman": 0.2141000514991989,
+      "frac_finite": 0.998
+    },
+    {
+      "stage": "features.0",
+      "median_spearman": 0.20147273403524835,
+      "frac_finite": 0.998
+    }
+  ],
+  "ig_climatology": [
+    {
+      "stage": "classifier.4",
+      "median_spearman": 0.82375691760308,
+      "frac_finite": 1.0
+    },
+    {
+      "stage": "classifier.1",
+      "median_spearman": 0.5786173050566086,
+      "frac_finite": 1.0
+    },
+    {
+      "stage": "features.6",
+      "median_spearman": 0.5365592442066797,
+      "frac_finite": 1.0
+    },
+    {
+      "stage": "features.3",
+      "median_spearman": 0.40958057832383277,
+      "frac_finite": 1.0
+    },
+    {
+      "stage": "features.0",
+      "median_spearman": 0.4395731414282785,
+      "frac_finite": 1.0
+    }
+  ],
+  "ig_low_ivt": [
+    {
+      "stage": "classifier.4",
+      "median_spearman": 0.8152514254509855,
+      "frac_finite": 1.0
+    },
+    {
+      "stage": "classifier.1",
+      "median_spearman": 0.4972150146290762,
+      "frac_finite": 1.0
+    },
+    {
+      "stage": "features.6",
+      "median_spearman": 0.4268658860592793,
+      "frac_finite": 1.0
+    },
+    {
+      "stage": "features.3",
+      "median_spearman": 0.26921890968415213,
+      "frac_finite": 1.0
+    },
+    {
+      "stage": "features.0",
+      "median_spearman": 0.30138777856972576,
+      "frac_finite": 1.0
+    }
+  ],
+  "lrp": [
+    {
+      "stage": "classifier.4",
+      "median_spearman": 0.8038146121159949,
+      "frac_finite": 0.966
+    },
+    {
+      "stage": "classifier.1",
+      "median_spearman": 0.5471908957095031,
+      "frac_finite": 0.966
+    },
+    {
+      "stage": "features.6",
+      "median_spearman": 0.47201685287346246,
+      "frac_finite": 0.966
+    },
+    {
+      "stage": "features.3",
+      "median_spearman": 0.3381674142337252,
+      "frac_finite": 0.966
+    },
+    {
+      "stage": "features.0",
+      "median_spearman": 0.25981160334751874,
+      "frac_finite": 0.966
+    }
+  ],
+  "gradcam": [
+    {
+      "stage": "classifier.4",
+      "median_spearman": -0.5755052312438365,
+      "frac_finite": 0.94
+    },
+    {
+      "stage": "classifier.1",
+      "median_spearman": 0.6396263972134162,
+      "frac_finite": 0.94
+    },
+    {
+      "stage": "features.6",
+      "median_spearman": 0.4977582822545378,
+      "frac_finite": 0.94
+    },
+    {
+      "stage": "features.3",
+      "median_spearman": 0.06547594390938821,
+      "frac_finite": 0.94
+    },
+    {
+      "stage": "features.0",
+      "median_spearman": 0.03411756472058862,
+      "frac_finite": 0.94
+    }
+  ],
+  "smoothgrad": [
+    {
+      "stage": "classifier.4",
+      "median_spearman": 0.6912198187246344,
+      "frac_finite": 1.0
+    },
+    {
+      "stage": "classifier.1",
+      "median_spearman": 0.5578417825469719,
+      "frac_finite": 1.0
+    },
+    {
+      "stage": "features.6",
+      "median_spearman": 0.3912203644169345,
+      "frac_finite": 1.0
+    },
+    {
+      "stage": "features.3",
+      "median_spearman": 0.2192805900097361,
+      "frac_finite": 1.0
+    },
+    {
+      "stage": "features.0",
+      "median_spearman": 0.2473116593479343,
+      "frac_finite": 1.0
+    }
+  ],
+  "input_x_gradient": [
+    {
+      "stage": "classifier.4",
+      "median_spearman": 0.7283690826065106,
+      "frac_finite": 0.966
+    },
+    {
+      "stage": "classifier.1",
+      "median_spearman": 0.42341066743087274,
+      "frac_finite": 0.966
+    },
+    {
+      "stage": "features.6",
+      "median_spearman": 0.2994850006462448,
+      "frac_finite": 0.966
+    },
+    {
+      "stage": "features.3",
+      "median_spearman": 0.07979912006495864,
+      "frac_finite": 0.966
+    },
+    {
+      "stage": "features.0",
+      "median_spearman": 0.09144628476590125,
+      "frac_finite": 0.966
+    }
+  ]
+}

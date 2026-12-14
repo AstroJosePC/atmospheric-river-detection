@@ -1,0 +1,31 @@
+{
+  "H1": {
+    "hypothesis": "H1: layer-1 level filters have effective IVT thresholds near 250",
+    "criterion": "median IVT* of level-sensitive (L >= 0.2), sum w > 0 filters in [200.0, 312.5] supports; outside [150.0, 400.0] falsifies; needs 4 of 5 seeds",
+    "verdict": "inconclusive",
+    "n_support": 1,
+    "n_falsify": 0
+  },
+  "H2": {
+    "hypothesis": "H2: depth moves channels from 'IVT above threshold' toward 'inside an AR'",
+    "criterion": "best-channel IoU(AR) - IoU(IVT>=250) larger at conv3 than conv1 and more conv3 channels labelled AR than IVT>=250 supports; the gap negative at every depth falsifies; needs 4 of 5 seeds",
+    "verdict": "inconclusive",
+    "n_support": 0,
+    "n_falsify": 0
+  },
+  "H3": {
+    "hypothesis": "H3: whole-river length and aspect are decodable beyond in-patch geometry",
+    "criterion": "Delta R^2 (in-patch geometry + head pre-ReLU units vs in-patch geometry alone) for parent log-length and log-aspect has a block-bootstrap CI above 0 and exceeds the random-network Delta R^2; needs 4 of 5 seeds",
+    "verdict": "supported"
+  },
+  "H8": {
+    "hypothesis": "H8: the network does not exploit patch position as a base-rate shortcut",
+    "criterion": "shortcut if position accuracy from head units exceeds the input-statistics control by > 0.1 AND adding position to the logit model gains > 0.01 test R^2; H8 falsified if a shortcut appears in 4 of 5 seeds",
+    "verdict": "supported"
+  },
+  "H4": {
+    "hypothesis": "H4: the network uses dry air along the river flanks as evidence",
+    "criterion": "supported if TCAV(strong dry flank) > 0.5 and significant in the required seeds AND either LRP flank enrichment on hits has CI > 1 (LRP passing fidelity) or the flank-aligned CRP channel beats every random channel; falsified if TCAV is not significant, LRP enrichment CI <= 1 (or LRP fails fidelity) and the CRP flank channel is no better than the random median",
+    "verdict": "inconclusive"
+  }
+}
